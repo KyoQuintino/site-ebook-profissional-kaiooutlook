@@ -422,7 +422,7 @@ const products: Product[] = [
   },
   {
     id: 32,
-    title: "Sucos Detox",
+    title: "101 Sucos Detox",
     category: "HÁBITOS NATURAIS E BEM-ESTAR",
     description: "Uma página especial dedicada ao universo dos sucos detox, com apresentação visual e informações para conhecer a proposta.",
     image: "101-sucos-detox-cover-lite.webp",
