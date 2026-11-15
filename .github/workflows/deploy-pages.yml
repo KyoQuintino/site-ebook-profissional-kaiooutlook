@@ -1,4 +1,5 @@
 name: Deploy ebook site to GitHub Pages
+# Publish the Vite static build through GitHub Actions Pages.
 
 on:
   push:
