@@ -233,6 +233,20 @@ const products: Product[] = [
     bullets: ["Exercícios de visualização criativa e foco", "Técnicas como Playlist da Vitória e Cineminha Mental", "Acesso digital e condições consultáveis no checkout Hotmart"],
   },
   {
+    id: 46,
+    title: "Nunca Pare de Aprender",
+    category: "DESENVOLVIMENTO PESSOAL · APRENDIZAGEM CONTÍNUA",
+    description: "Em um mundo que muda rapidamente, descubra como desenvolver sua capacidade de aprender, transformar experiência em competência e continuar relevante na vida profissional.",
+    image: "nunca-pare-de-aprender-cover.svg",
+    imageFit: "contain",
+    href: "https://scale-soft-growth-lab.base44.app/",
+    actionLabel: "Conhecer e comprar",
+    tag: "NOVA LEITURA",
+    author: "Bradley R. Staats",
+    bullets: ["Princípios para aprender de forma mais eficaz", "Estratégias para superar obstáculos ao aprendizado", "Como transformar experiência em competência"],
+  },
+
+  {
     id: 43,
     title: "Você Pode Curar Sua Vida",
     category: "AUTOCONHECIMENTO · AMOR-PRÓPRIO · TRANSFORMAÇÃO",
