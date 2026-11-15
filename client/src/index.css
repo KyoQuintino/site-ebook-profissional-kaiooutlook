@@ -593,3 +593,44 @@ button:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px
   .decision-proof p { font-size:14px; }
   .search-suggestions { max-height:260px; overflow:auto; }
 }
+
+
+/* Correção mobile: WhatsApp compacto e hero com melhor respiro. */
+@media (max-width: 640px) {
+  .site-shell .floating-whatsapp {
+    right: 16px;
+    bottom: max(18px, env(safe-area-inset-bottom));
+    width: 52px;
+    min-width: 52px;
+    height: 52px;
+    min-height: 52px;
+    padding: 0;
+    justify-content: center;
+    gap: 0;
+    border-radius: 50%;
+    box-shadow: 0 5px 18px #10271d38;
+  }
+  .site-shell .floating-whatsapp span {
+    display: none;
+  }
+  .site-shell .floating-whatsapp svg {
+    width: 23px;
+    height: 23px;
+  }
+  .site-shell .hero {
+    padding-top: 34px;
+    padding-bottom: 54px;
+  }
+  .site-shell .hero-copy h1 {
+    max-width: 100%;
+    font-size: clamp(39px, 10.5vw, 44px);
+    line-height: 1.02;
+    overflow-wrap: normal;
+  }
+  .site-shell .eyebrow {
+    gap: 8px;
+    font-size: 9px;
+    line-height: 1.55;
+    letter-spacing: .12em;
+  }
+}
