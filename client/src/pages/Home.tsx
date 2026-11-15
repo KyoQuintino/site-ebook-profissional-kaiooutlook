@@ -247,6 +247,19 @@ const products: Product[] = [
   },
 
   {
+    id: 47,
+    title: "FOCO — Onde a atenção vai, a vida segue.",
+    category: "DESENVOLVIMENTO PESSOAL · FOCO E CONCENTRAÇÃO",
+    description: "Um método de 21 dias para reconstruir a capacidade de concentração que o mundo digital treinou você a perder — sem prometer disciplina infinita e sem virar monge.",
+    image: "",
+    href: "https://focu-hub.base44.app/",
+    presentationUrl: "https://focu-hub.base44.app/",
+    actionLabel: "Conhecer o e-book",
+    tag: "NOVA LEITURA",
+    bullets: ["Método prático de 21 dias para treinar a concentração", "Estratégias para lidar com distrações digitais", "Conheça a apresentação completa na página oficial"],
+  },
+
+  {
     id: 43,
     title: "Você Pode Curar Sua Vida",
     category: "AUTOCONHECIMENTO · AMOR-PRÓPRIO · TRANSFORMAÇÃO",
