@@ -495,7 +495,7 @@ const products: Product[] = [
     title: "Por Que Fazemos o Que Fazemos?",
     category: "PROPÓSITO · TRABALHO · MOTIVAÇÃO",
     description: "Uma reflexão de Mario Sergio Cortella sobre propósito, trabalho, motivação, ética e o sentido por trás das escolhas cotidianas.",
-    image: "por-que-fazemos-o-que-fazemos.webp",
+    image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/3bb5c03c3964ef6cd8577c698d7c4dce11777bd0/porque%20fazemos%20o%20que%20fazemos.jpg",
     imageFit: "contain",
     imageAspectRatio: "landscape",
     href: "https://go.hotmart.com/D108120243C",
