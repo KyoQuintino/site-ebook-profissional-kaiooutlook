@@ -440,7 +440,7 @@ const products: Product[] = [
     title: "Os Pré-Socráticos",
     category: "FILOSOFIA · HISTÓRIA DAS IDEIAS",
     description: "Uma edição de estudo sobre os primeiros filósofos gregos, com introdução histórica, fragmentos, doxografia e comentários — da passagem do mito à investigação racional.",
-    image: "/assets/os-pre-socraticos.jpg",
+    image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/48b37d487df812612e701d998e7c18d0822493b3/Os-Pr%C3%A9-S%C3%B3crates.jpg",
     imageFit: "contain",
     href: "https://pay.kiwify.com.br/4LPCjeC",
     presentationUrl: "https://kiwify.app/PsfF1e3",
