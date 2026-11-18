@@ -550,7 +550,7 @@ const products: Product[] = [
     title: "40 Dias com Deus",
     category: "DEVOCIONAL · FÉ E ESPIRITUALIDADE",
     description: "Uma jornada de 40 dias para dedicar tempo à fé, à reflexão e à conexão com Deus.",
-    image: "/assets/40-dias-com-deus.jpg",
+    image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/48b37d487df812612e701d998e7c18d0822493b3/40-dias.jpg",
     imageFit: "contain",
     href: "https://40-dias-com-deus.vercel.app/",
     presentationUrl: "https://40-dias-com-deus.vercel.app/",
