@@ -237,7 +237,7 @@ const products: Product[] = [
     title: "Nunca Pare de Aprender",
     category: "DESENVOLVIMENTO PESSOAL · APRENDIZAGEM CONTÍNUA",
     description: "Em um mundo que muda rapidamente, descubra como desenvolver sua capacidade de aprender, transformar experiência em competência e continuar relevante na vida profissional.",
-    image: "nunca-pare-de-aprender-cover.svg",
+    image: "https://raw.githubusercontent.com/KyoQuintino/Capas-de-E-book/0db5cd4e2f09298aa21a7b81da7f30138d91c962/Nunca-pare-de-aprender.jpg",
     imageFit: "contain",
     href: "https://scale-soft-growth-lab.base44.app/",
     actionLabel: "Conhecer e comprar",
