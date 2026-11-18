@@ -339,7 +339,7 @@ const products: Product[] = [
     title: "Salmos Explicados",
     category: "ESTUDO BÍBLICO APLICADO",
     description: "Da leitura à compreensão: um salmo de cada vez.",
-    image: "salmos-novo_cf504a57.webp",
+    image: "https://raw.githubusercontent.com/KyoQuintino/salmos-explicando-quintinoferreirakyo/86d5da50736214d290e6c8657401f6e8c76321dd/assets/salmos-capa.png",
     href: "https://go.hotmart.com/V107769727G",
     tag: "LEITURA GUIADA",
     bullets: ["Contexto e aplicação", "Estudo para a rotina", "Leitura no seu tempo"],
