@@ -184,7 +184,7 @@ const products: Product[] = [
     title: "100 Sucos com Poderes Medicinais",
     category: "HÁBITOS NATURAIS E BEM-ESTAR",
     description: "Um guia de receitas com frutas, verduras, legumes e hortaliças, reunindo ingredientes, quantidades e orientações de preparo para ampliar seu repertório de bebidas naturais.",
-    image: "https://raw.githubusercontent.com/KyoQuintino/100-Sucos-com-Poderes-Medicinais/main/assets/ingredientes-naturais.svg",
+    image: "https://raw.githubusercontent.com/KyoQuintino/100-Sucos-com-Poderes-Medicinais/ec9f5c889a1d31c59b67a3fa17f06832c81e5d33/assets/Screenshot_20261118_090539_WPS%20Office.png",
     imageFit: "contain",
     href: "https://go.hotmart.com/F108486675S",
     actionLabel: "Comprar na Hotmart",
