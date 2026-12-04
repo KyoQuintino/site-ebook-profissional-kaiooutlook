@@ -631,12 +631,10 @@ function categoryFor(product: Product) {
   if (/liderança|negócio|guerra cultural|arte da guerra|estratégia|trabalho|gestão/.test(text)) return "Negócios e Liderança";
   return "Desenvolvimento Pessoal";
 }
-const categoryOptions = ["Todos", "Fé e Espiritualidade", "Bem-estar", "Desenvolvimento Pessoal", "Família e Relacionamentos", "Filosofia e Conhecimento", "Negócios e Liderança"];
 
 export default function Home() {
   const { theme, toggleTheme } = useTheme();
   const [query, setQuery] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState("Todos");
   const [selected, setSelected] = useState<Product | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [testimonialIndex, setTestimonialIndex] = useState(0);
@@ -670,10 +668,9 @@ export default function Home() {
     return products.filter((product) => {
       const searchable = `${product.title} ${product.category} ${product.description} ${product.author ?? ""}`.toLowerCase();
       const matchesQuery = !normalizedQuery || searchable.includes(normalizedQuery);
-      const matchesCategory = selectedCategory === "Todos" || categoryFor(product) === selectedCategory;
-      return matchesQuery && matchesCategory;
+      return matchesQuery;
     }).sort((a, b) => a.title.localeCompare(b.title, "pt-BR", { sensitivity: "base", numeric: true }));
-  }, [query, selectedCategory]);
+  }, [query]);
 
   const suggestions = useMemo(() => {
     const term = query.trim().toLowerCase();
@@ -778,11 +775,6 @@ export default function Home() {
             </div>
             <div className="result-count"><strong>{filtered.length}</strong> leituras para explorar</div>
           </div>
-          <div className="category-filters" role="group" aria-label="Filtros de categoria — acompanham a rolagem">
-            {categoryOptions.map((category) => (
-              <button key={category} type="button" className={`category-filter ${selectedCategory === category ? "is-active" : ""}`} aria-pressed={selectedCategory === category} onClick={() => setSelectedCategory(category)}>{category}</button>
-            ))}
-          </div>
           <div className="catalog-hint"><BookOpen size={15} /><span>Comece pelo que você quer transformar hoje.</span><span className="hint-rule" /></div>
           <div className="product-grid">
             {filtered.map((product) => (
@@ -803,7 +795,7 @@ export default function Home() {
               </article>
             ))}
           </div>
-          {filtered.length === 0 && <div className="empty-state"><BookOpen size={28} /><h3>Nenhuma leitura encontrada</h3><p>Tente outra palavra ou limpe a busca para ver toda a coleção.</p><button className="button button-outline" onClick={() => { setQuery(""); setSelectedCategory("Todos"); }}>Ver todos os e-books</button></div>}
+          {filtered.length === 0 && <div className="empty-state"><BookOpen size={28} /><h3>Nenhuma leitura encontrada</h3><p>Tente outra palavra ou limpe a busca para ver toda a coleção.</p><button className="button button-outline" onClick={() => setQuery("")}>Ver todos os e-books</button></div>}
         </section>
 
         <section className="detail-feature section-wrap" id="sobre">
@@ -814,7 +806,6 @@ export default function Home() {
 
 
         <style>{`
-          #colecao .category-filters { position: sticky; top: 10px; z-index: 30; padding: 12px; margin: 0 -12px 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface, var(--white)); box-shadow: 0 8px 24px rgba(30,35,28,.08); }
           .decision-proof { grid-template-columns: auto minmax(0,1fr) auto auto auto; }
           .decision-proof-controls { display:flex; align-items:center; gap:8px; }
           @media (max-width:900px) { .decision-proof { grid-template-columns: auto minmax(0,1fr); } .decision-proof-controls { grid-column:2; } }
