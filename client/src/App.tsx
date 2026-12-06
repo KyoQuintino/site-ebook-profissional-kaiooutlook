@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 
 import BookLanding from "@/pages/BookLanding";
+import StoreAssistant from "@/components/StoreAssistant";
 
 function AppRoutes() {
   // make sure to consider if you need authentication for certain routes
@@ -39,6 +40,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <WouterRouter base={import.meta.env.BASE_URL.slice(0, -1)}><AppRoutes /></WouterRouter>
+          <StoreAssistant />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
