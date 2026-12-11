@@ -3,7 +3,10 @@
   "builds": [
     {
       "src": "api/index.py",
-      "use": "@vercel/python"
+      "use": "@vercel/python",
+      "config": {
+        "includeFiles": "client/public/**,templates/**,catalog.json"
+      }
     }
   ],
   "routes": [
@@ -34,10 +37,5 @@
         }
       ]
     }
-  ],
-  "functions": {
-    "api/index.py": {
-      "includeFiles": "client/public/**,templates/**,catalog.json"
-    }
-  }
+  ]
 }
