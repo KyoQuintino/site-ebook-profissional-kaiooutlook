@@ -768,3 +768,98 @@ button:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px
   .site-shell .product-info h3 { font-size: 10px; }
   .site-shell .product-info p { font-size: 8px; }
 }
+
+
+/* DigitalQuintino — catálogo leve e consistente em todas as telas.
+   Duas capas por linha em desktop, tablet e celular. */
+.site-shell .product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: clamp(18px, 2.4vw, 32px);
+  align-items: start;
+}
+.site-shell .product-card {
+  min-width: 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 440px;
+}
+.site-shell .product-card .cover-card,
+.site-shell .product-card .cover {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+.site-shell .product-card .cover-art {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.site-shell .product-info {
+  min-width: 0;
+}
+.site-shell .product-info h3 {
+  overflow-wrap: anywhere;
+  font-size: clamp(14px, 1.35vw, 19px);
+  line-height: 1.25;
+}
+.site-shell .product-info p {
+  font-size: clamp(11px, 1vw, 14px);
+  line-height: 1.5;
+}
+.site-shell .product-footer {
+  gap: 8px;
+}
+.site-shell .product-footer .buy-link {
+  min-height: 40px;
+  font-size: clamp(10px, .95vw, 12px);
+}
+@media (max-width: 640px) {
+  .site-shell .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px 12px;
+  }
+  .site-shell .product-info { padding-top: 9px; }
+  .site-shell .product-category { font-size: 8px; line-height: 1.35; }
+  .site-shell .product-tag { font-size: 7px; line-height: 1.35; }
+  .site-shell .product-info h3 {
+    min-height: 0;
+    margin: 6px 0;
+    font-size: clamp(13px, 3.8vw, 16px);
+    line-height: 1.25;
+  }
+  .site-shell .product-info p {
+    min-height: 0;
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  .site-shell .product-footer {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 9px;
+  }
+  .site-shell .product-footer .details-link {
+    align-self: flex-start;
+    min-height: 32px;
+    font-size: 10px;
+  }
+  .site-shell .product-footer .buy-link {
+    width: 100%;
+    min-height: 40px;
+    padding: 0 6px;
+    font-size: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .site-shell .product-grid { gap: 18px 9px; }
+  .site-shell .product-info h3 { font-size: 12px; }
+  .site-shell .product-info p { font-size: 10px; }
+}
+/* Reduz efeitos pesados sem alterar a identidade visual. */
+.site-shell .product-card,
+.site-shell .product-card *,
+.site-shell .cover-art {
+  animation: none !important;
+  transition-duration: .12s;
+}
+.site-shell .cover-backdrop { display: none !important; }
