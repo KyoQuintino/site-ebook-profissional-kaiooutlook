@@ -582,8 +582,21 @@ const products: Product[] = [
     tag: "NOVA LEITURA",
     author: "Nicolau Maquiavel",
     bullets: ["Reflexões sobre estratégia e organização", "Liderança, disciplina e preparação", "Acesse a apresentação completa e o checkout na página oficial"],
-  },
-
+  },,
+  {
+    id: 48,
+    title: "O Poder de Ser Intencional: Você Atrai o que Manifesta",
+    category: "DESENVOLVIMENTO PESSOAL · INTENCIONALIDADE · PROPÓSITO",
+    description: "Um convite para deixar de esperar a vida acontecer e agir com intencionalidade na construção do futuro, com objetivos de curto, médio e longo prazo.",
+    image: "",
+    imageFit: "contain",
+    href: "https://o-poder-de-ser-intencional.vercel.app/",
+    presentationUrl: "https://o-poder-de-ser-intencional.vercel.app/",
+    actionLabel: "Conhecer o e-book",
+    tag: "NOVA LEITURA",
+    author: "Rose Gomes",
+    bullets: ["Reflexões sobre intencionalidade e propósito", "Planejamento do futuro em curto, médio e longo prazo", "Página de apresentação do e-book"]
+  }
 ];
 
 const featured = [products.find((product) => product.id === 40)!, products[18], products[19]];
