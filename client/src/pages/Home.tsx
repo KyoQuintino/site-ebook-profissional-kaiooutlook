@@ -582,7 +582,7 @@ const products: Product[] = [
     tag: "NOVA LEITURA",
     author: "Nicolau Maquiavel",
     bullets: ["Reflexões sobre estratégia e organização", "Liderança, disciplina e preparação", "Acesse a apresentação completa e o checkout na página oficial"],
-  },,
+  },
   {
     id: 48,
     title: "O Poder de Ser Intencional: Você Atrai o que Manifesta",
@@ -596,6 +596,19 @@ const products: Product[] = [
     tag: "NOVA LEITURA",
     author: "Rose Gomes",
     bullets: ["Reflexões sobre intencionalidade e propósito", "Planejamento do futuro em curto, médio e longo prazo", "Página de apresentação do e-book"]
+  },
+
+  {
+    id: 49,
+    title: "20 Maneiras de Fazer R$ 1.000,00 em 7 Dias",
+    category: "RENDA EXTRA · EMPREENDEDORISMO · IDEIAS DE NEGÓCIO",
+    description: "Um guia prático com 20 possibilidades de renda extra — presenciais e digitais — para comparar oportunidades e escolher um primeiro passo compatível com seus recursos e sua realidade.",
+    image: "https://raw.githubusercontent.com/KyoQuintino/20-maneiras-de-fazer-1000-em-7-dias/main/client/public/ebook-cover.png",
+    imageFit: "contain",
+    href: "https://pay.kiwify.com.br/0gBihcN",
+    actionLabel: "Comprar na Kiwify",
+    tag: "NOVA LEITURA",
+    bullets: ["20 ideias de renda extra em diferentes áreas", "Orientações para avaliar recursos, divulgação e primeiros passos", "O título apresenta um objetivo de referência, não uma promessa de ganhos: os resultados variam conforme execução e demanda"]
   }
 ];
 
