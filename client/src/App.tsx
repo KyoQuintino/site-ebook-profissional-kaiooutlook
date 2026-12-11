@@ -1,7 +1,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
-import { Route, Switch, Router as WouterRouter } from "wouter";
+import { Redirect, Route, Switch, Router as WouterRouter } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
@@ -12,7 +12,8 @@ function AppRoutes() {
   // make sure to consider if you need authentication for certain routes
   return (
     <Switch>
-      <Route path={"/"} component={Home} />
+      <Route path={"/"}><Redirect to="/vitrine" /></Route>
+      <Route path={"/vitrine"} component={Home} />
       <Route path={"/como-fazer-amigos-e-influenciar-pessoas"} component={BookLanding} />
       <Route path={"/triade-do-tempo"} component={BookLanding} />
       <Route path={"/101-sucos-detox"} component={BookLanding} />
