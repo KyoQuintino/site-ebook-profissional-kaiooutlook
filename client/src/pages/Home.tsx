@@ -663,12 +663,6 @@ export default function Home() {
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<Product | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [testimonialIndex, setTestimonialIndex] = useState(0);
-  const readerQuotes = [
-    { quote: "Minha filha de 5 anos agora pede para orar antes de dormir todos os dias. Esse guia mudou nossa rotina de uma forma linda e inesperada.", name: "Ana Paula S.", role: "Mãe de 2 filhos" },
-    { quote: "Eu não sabia como falar sobre Deus com meu filho pequeno. O guia me deu as palavras certas e a confiança que eu precisava.", name: "Carlos M.", role: "Pai de primeira viagem" },
-    { quote: "As atividades são incríveis! Meu filho de 7 anos adora a hora da oração que criamos juntos. O vínculo ficou muito mais forte.", name: "Fernanda R.", role: "Mãe e professora" },
-  ];
 
   useEffect(() => {
     document.title = "DigitalQuintino — E-books para viver melhor";
@@ -777,18 +771,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="decision-proof section-wrap" aria-label="Depoimentos de leitores">
-          <div className="decision-proof-stars" aria-hidden="true">★★★★★</div>
-          <p>“{readerQuotes[testimonialIndex].quote}”</p>
-          <span>{readerQuotes[testimonialIndex].name} · {readerQuotes[testimonialIndex].role}</span>
-          <div className="decision-proof-controls">
-            <button type="button" onClick={() => setTestimonialIndex((index) => (index + readerQuotes.length - 1) % readerQuotes.length)} aria-label="Depoimento anterior">‹</button>
-            <span>{testimonialIndex + 1} / {readerQuotes.length}</span>
-            <button type="button" onClick={() => setTestimonialIndex((index) => (index + 1) % readerQuotes.length)} aria-label="Próximo depoimento">›</button>
-          </div>
-          <a href="#depoimentos">Ver todos os depoimentos <ArrowUpRight size={13} /></a>
-        </section>
-
         <section className="catalog section-wrap" id="colecao">
           <div className="catalog-intro">
             <div><div className="eyebrow">A COLEÇÃO DIGITALQUINTINO</div><h2>Escolha a próxima <i>virada.</i></h2></div>
@@ -854,28 +836,25 @@ export default function Home() {
         `}</style>
         <section className="testimonials-section section-wrap" id="depoimentos" aria-labelledby="testimonials-title">
           <div className="testimonials-heading">
-            <div className="eyebrow">HISTÓRIAS DE FAMÍLIA</div>
-            <h2 id="testimonials-title">Palavras que vêm do <i>coração.</i></h2>
-            <p>Experiências compartilhadas por famílias que encontraram novas maneiras de cultivar a fé e a oração no dia a dia.</p>
+            <div className="eyebrow">COMPRA SIMPLES E TRANSPARENTE</div>
+            <h2 id="testimonials-title">Sua próxima leitura, em <i>três passos.</i></h2>
+            <p>Veja como encontrar um título, conferir os detalhes da oferta e acessar seu conteúdo com clareza.</p>
           </div>
           <div className="testimonials-grid">
             <article className="testimonial-card">
-              <div className="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-              <blockquote className="testimonial-quote">“Minha filha de 5 anos agora pede para orar antes de dormir todos os dias. Esse guia mudou nossa rotina de uma forma linda e inesperada.”</blockquote>
-              <p className="testimonial-author">Ana Paula S.</p>
-              <span className="testimonial-role">Mãe de 2 filhos</span>
+              <div className="testimonial-stars">01</div>
+              <h3 className="testimonial-author">Escolha por interesse</h3>
+              <p className="testimonial-quote">Explore a coleção por tema, título ou autor e abra os detalhes do e-book que combina com seu momento.</p>
             </article>
             <article className="testimonial-card">
-              <div className="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-              <blockquote className="testimonial-quote">“Eu não sabia como falar sobre Deus com meu filho pequeno. O guia me deu as palavras certas e a confiança que eu precisava.”</blockquote>
-              <p className="testimonial-author">Carlos M.</p>
-              <span className="testimonial-role">Pai de primeira viagem</span>
+              <div className="testimonial-stars">02</div>
+              <h3 className="testimonial-author">Confira a oferta</h3>
+              <p className="testimonial-quote">Leia a descrição e veja as condições, o preço, a forma de pagamento e a garantia diretamente na página oficial de checkout.</p>
             </article>
             <article className="testimonial-card">
-              <div className="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-              <blockquote className="testimonial-quote">“As atividades são incríveis! Meu filho de 7 anos adora a ‘hora da oração’ que criamos juntos. O vínculo ficou muito mais forte.”</blockquote>
-              <p className="testimonial-author">Fernanda R.</p>
-              <span className="testimonial-role">Mãe e professora</span>
+              <div className="testimonial-stars">03</div>
+              <h3 className="testimonial-author">Receba seu acesso</h3>
+              <p className="testimonial-quote">Após a confirmação da compra, siga as instruções enviadas pela plataforma responsável para acessar seu conteúdo digital.</p>
             </article>
           </div>
         </section>
