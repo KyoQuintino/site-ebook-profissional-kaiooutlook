@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 
 import BookLanding from "@/pages/BookLanding";
+import Admin from "@/pages/Admin";
 
 function AppRoutes() {
   // make sure to consider if you need authentication for certain routes
@@ -14,6 +15,7 @@ function AppRoutes() {
     <Switch>
       <Route path={"/"}><Redirect to="/vitrine" /></Route>
       <Route path={"/vitrine"} component={Home} />
+      <Route path={"/admin"} component={Admin} />
       <Route path={"/como-fazer-amigos-e-influenciar-pessoas"} component={BookLanding} />
       <Route path={"/triade-do-tempo"} component={BookLanding} />
       <Route path={"/101-sucos-detox"} component={BookLanding} />
