@@ -20,6 +20,7 @@ const navigation = [
 
 export default function Admin() {
   const [section, setSection] = useState<Section>("overview");
+  const logout = trpc.auth.logout.useMutation({ onSuccess: () => window.location.reload() });
   const { data: user, isLoading, error, refetch } = trpc.auth.me.useQuery();
 
   if (isLoading) {
@@ -78,7 +79,7 @@ export default function Admin() {
         <div className="admin-sidebar-bottom">
           <div className="admin-user-avatar">{(user.name || user.email || "A").slice(0, 1).toUpperCase()}</div>
           <div className="admin-user-copy"><strong>{user.name || "Administrador"}</strong><small>{user.email || "Conta autorizada"}</small></div>
-          <button className="admin-icon-button" title="Sair" aria-label="Sair" onClick={() => { window.location.href = "/api/logout"; }}><LogOut size={17} /></button>
+          <button className="admin-icon-button" title="Sair" aria-label="Sair" onClick={() => logout.mutate()}><LogOut size={17} /></button>
         </div>
       </aside>
 
