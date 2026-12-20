@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import {
-  Activity, ArrowUpRight, BookOpen, ChartNoAxesCombined, CircleAlert,
+  Activity, ArrowUpRight, BookOpen, ChartNoAxesCombined,
   CreditCard, ExternalLink, LayoutDashboard, LogOut, Settings, ShieldCheck,
-  ShoppingBag, Users,
+  ShoppingBag,
 } from "lucide-react";
 import { trpc } from "@/lib/trpc";
 import { startLogin } from "@/const";
