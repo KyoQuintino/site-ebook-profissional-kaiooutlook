@@ -616,7 +616,7 @@ const products: Product[] = [
     title: "O Poder do Perdão",
     category: "DESENVOLVIMENTO PESSOAL · RELAÇÕES E AUTOCONHECIMENTO",
     description: "Uma leitura para refletir sobre mágoas, limites, reconciliação e a possibilidade de seguir em frente com mais serenidade.",
-    image: "https://raw.githubusercontent.com/KyoQuintino/app/feature/neon-postgres-migration/frontend/public/covers/o-poder-do-perdao.svg",
+    image: "https://raw.githubusercontent.com/KyoQuintino/app/e15e486720caa331d9e1830ed1861a5d6c3d9443/frontend/public/covers/o-poder-do-perdao.svg",
     imageFit: "contain",
     href: "https://pay.hotmart.com/O108999319A",
     presentationUrl: "https://o-poder-do-perdao.vercel.app/",
