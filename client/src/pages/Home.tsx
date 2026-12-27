@@ -624,6 +624,20 @@ const products: Product[] = [
     author: "DigitalQuintino",
     bullets: ["Reflexões sobre o significado do perdão", "Compreensão de mágoas e limites saudáveis", "Conheça a apresentação e confira as condições no checkout"],
   },
+  {
+    id: 51,
+    title: "A coragem de não agradar",
+    category: "DESENVOLVIMENTO PESSOAL · RELAÇÕES E AUTOCONHECIMENTO",
+    description: "Um diálogo sobre psicologia adleriana, escolhas, relações e liberdade diante das expectativas e da aprovação alheia.",
+    image: "https://a-coragem-de-nao-agradar.vercel.app/images/capa-coragem.webp",
+    imageFit: "contain",
+    href: "https://pay.hotmart.com/Y109196883A",
+    presentationUrl: "https://a-coragem-de-nao-agradar.vercel.app/",
+    actionLabel: "Comprar na Hotmart",
+    tag: "NOVA LEITURA",
+    author: "Ichiro Kishimi e Fumitake Koga",
+    bullets: ["Uma conversa sobre psicologia adleriana", "Reflexões sobre escolhas, relações e pertencimento", "Explore a apresentação e confira as condições no checkout Hotmart"],
+  },
 ];
 
 const featured = [products.find((product) => product.id === 40)!, products[18], products[19]];
