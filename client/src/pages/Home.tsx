@@ -610,6 +610,21 @@ const products: Product[] = [
     tag: "NOVA LEITURA",
     bullets: ["20 ideias de renda extra em diferentes áreas", "Orientações para avaliar recursos, divulgação e primeiros passos", "O título apresenta um objetivo de referência, não uma promessa de ganhos: os resultados variam conforme execução e demanda"]
   }
+
+  {
+    id: 50,
+    title: "O Poder do Perdão",
+    category: "DESENVOLVIMENTO PESSOAL · RELAÇÕES E AUTOCONHECIMENTO",
+    description: "Uma leitura para refletir sobre mágoas, limites, reconciliação e a possibilidade de seguir em frente com mais serenidade.",
+    image: "https://raw.githubusercontent.com/KyoQuintino/app/feature/neon-postgres-migration/frontend/public/covers/o-poder-do-perdao.svg",
+    imageFit: "contain",
+    href: "https://pay.hotmart.com/O108999319A",
+    presentationUrl: "https://o-poder-do-perdao.vercel.app/",
+    actionLabel: "Comprar na Hotmart",
+    tag: "NOVA LEITURA",
+    author: "DigitalQuintino",
+    bullets: ["Reflexões sobre o significado do perdão", "Compreensão de mágoas e limites saudáveis", "Conheça a apresentação e confira as condições no checkout"],
+  },
 ];
 
 const featured = [products.find((product) => product.id === 40)!, products[18], products[19]];
