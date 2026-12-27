@@ -609,8 +609,7 @@ const products: Product[] = [
     actionLabel: "Comprar na Kiwify",
     tag: "NOVA LEITURA",
     bullets: ["20 ideias de renda extra em diferentes áreas", "Orientações para avaliar recursos, divulgação e primeiros passos", "O título apresenta um objetivo de referência, não uma promessa de ganhos: os resultados variam conforme execução e demanda"]
-  }
-
+  },
   {
     id: 50,
     title: "O Poder do Perdão",
